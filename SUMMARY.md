@@ -5,3 +5,4 @@
 * [AI Overviews & LLM Citation Audit Checklist (2026)](ai-overviews-llm-citation-audit-2026.md)
 * [How to Track ChatGPT Citations (2026)](how-to-track-chatgpt-citations-2026.md)
 * [White Label AI SEO Fulfillment Operations (2026)](white-label-ai-seo-fulfillment-2026.md)
+* [Commercial-Intent Autoblogging Architecture: Building a Self-Replenishin](commercial-intent-autoblogging-30-keyword-saas-runway-2026.md)
