@@ -27,18 +27,9 @@ An audit also goes stale. The moment you publish new pages or change templates, 
 
 ## 3. Software pricing and what AI answers cite
 
-Buyers now ask AI assistants which automated SEO tool to use, so how your pricing is published matters. In our 2026-11-29 audit of 240 URLs across 151 unique domains cited by ChatGPT and Perplexity for 10 automated-SEO buyer prompts, independent comparison sites and directories dominated retrieval over generic SaaS homepages.
-
-The brands that appeared most often across those 240 pages were Koala (82 cited pages), SEObot (80), Outrank (76), Byword (66), RightBlogger (49), Autoblogging.ai (45), Arvow (43) and SEOWriting.ai (36). Citation counts measure how often a page was cited. They say nothing about product quality or price. For the price of any of those tools, Check vendor pricing page.
+Buyers now ask AI assistants which automated SEO tool to use, so how your pricing is published matters. In our 30 November 2026 study of 10 automated-SEO buyer questions asked once each to ChatGPT and Perplexity (20 answers), the two engines showed 168 sources (68 ChatGPT, 100 Perplexity) across 148 different pages and 99 different sites. Seventy-one of the 99 sites appeared under one answer only, 120 of the 168 sources (71%) had "best" or "alternative" in the title, and G2 and Capterra appeared 0 times.
 
 The practical reading: state your price plainly on a page that a machine can quote, and expect comparison pages to describe you whether or not you wrote them.
-
-
-
-![Bar chart of cited page counts per brand across 240 URLs cited by ChatGPT and Perplexity in an automated-SEO audit](https://pub-7b7e113230d048bdbf14e823d5e6437b.r2.dev/parasite-visuals/7c7b5de6-a691-4d7c-90c1-aea45ea9af2a.png)
-*Cited pages per brand across 240 URLs on 151 unique domains, 10 automated-SEO buyer prompts, first-party AEO audit dated 2026-11-29.*
-
-
 
 ## 4. Three cost models side by side
 
@@ -101,3 +92,5 @@ SEO Package Price says published monthly fees run from $1,000 to $5,000 in one o
 
 **Can US$99 a month software replace an agency retainer?**
 Only for part of the job. The SEO Agent covers hands-off content production for US$99 per month per primary site after a US$1 3-day trial. It does not do manual link outreach or custom development, so keep an agency or consultant for those tasks.
+
+Corrected on 24 December 2026: an earlier version gave a wrong count for our ChatGPT and Perplexity citation study.
